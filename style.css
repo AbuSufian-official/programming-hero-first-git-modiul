@@ -10,4 +10,5 @@ h1{
 button{
     font-size: 2rem;
     color: red;
+    border-top: 1px solid greenyellow;
 }
